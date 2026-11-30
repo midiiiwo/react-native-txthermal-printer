@@ -13,7 +13,7 @@ Pod::Spec.new do |s|
   s.platforms      = {
     :ios => '16.4'
   }
-  s.source         = { git: package['repository']['url'], tag: "v#{s.version}" }
+  s.source         = { git: package['repository']['url'].sub(/^git\+/, ''), tag: "v#{s.version}" }
   s.static_framework = true
   s.swift_version  = '5.9'
 

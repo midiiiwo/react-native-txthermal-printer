@@ -35,13 +35,13 @@
   ],
   "author": "midiiiwo",
   "license": "MIT",
-  "homepage": "https://github.com/REPLACE_ME/react-native-txthermal-printer#readme",
+  "homepage": "https://github.com/midiiiwo/react-native-txthermal-printer#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/REPLACE_ME/react-native-txthermal-printer.git"
+    "url": "git+https://github.com/midiiiwo/react-native-txthermal-printer.git"
   },
   "bugs": {
-    "url": "https://github.com/REPLACE_ME/react-native-txthermal-printer/issues"
+    "url": "https://github.com/midiiiwo/react-native-txthermal-printer/issues"
   },
   "peerDependencies": {
     "expo": ">=53.0.0",
