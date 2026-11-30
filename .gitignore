@@ -1,0 +1,11 @@
+node_modules/
+build/
+*.tgz
+.DS_Store
+android/.gradle/
+android/build/
+android/.cxx/
+ios/build/
+*.xcworkspace
+Pods/
+coverage/
